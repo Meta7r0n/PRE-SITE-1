@@ -8,7 +8,7 @@ window.PRE_CONFIG = Object.freeze({
   phone: '',
   // Personal NJ electrical contractor license; never substitute a business permit here.
   electricalLicenseNumber: '34EI01933800',
-  businessPermitNumber: '',
+  businessPermitNumber: '34EB01933800',
   primaryDomain: 'prelectricnj.com',
   // Use only actual, owner-selected job photographs: { src, alt, title, description }.
   projectPhotos: []

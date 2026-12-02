@@ -315,7 +315,7 @@
     aboutPermit.hidden = false;
   }
   if (config.businessPermitNumber) {
-    $('#permit-line').textContent = `NJ Business Permit #${config.businessPermitNumber}`;
+    $('#permit-line').textContent = `Electrical Contractor Bus. Permit #${config.businessPermitNumber}`;
     $('#permit-line').hidden = false;
   }
   const contact = $('#direct-contact');
